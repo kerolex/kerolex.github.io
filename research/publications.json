@@ -1082,5 +1082,64 @@
     "abstract": "",
     "bibtex": "",
     "thesisInfo": "<strong>Advisors:</strong><br/>Dr. Nicola Conci, University of Trento, Italy<br/>Dr. <a href=\"https://team.inria.fr/robotlearn/team-members/radu-patrice-horaud/\" style=\"color: #0066cc;\" target=\"_blank\">Radu Patrice Horaud</a>, INRIA Grenoble Rhône-Alpes, France<br/>Dr. <a href=\"http://xavirema.eu/\" style=\"color: #0066cc;\" target=\"_blank\">Xavier Alameda-Pineda</a>, INRIA Grenoble Rhône-Alpes, France<br/>Dr. <a href=\"https://sites.google.com/site/sileyeoba/home\" style=\"color: #0066cc;\" target=\"_blank\">Sileye Ba</a>, INRIA Grenoble Rhône-Alpes, France"
+  },
+  {
+    "filter": "posters",
+    "year": "2027",
+    "image": "../images/hcmiw26.png",
+    "imageAlt": "UKRMWS 2027 - Affordances Poster",
+    "title": "Reproducible Multimodal Affordance Prediction",
+    "venue": "The 8th UK Robot Manipulation Workshop, 7-8 January 2027",
+    "authors": "T. Apicella, <b>A. Xompero</b>, A. Cavallaro",
+    "links": [
+      {
+        "label": "abstract",
+        "action": "abstract"
+      },
+      {
+        "label": "extended-abstract",
+        "url": "../extended-abstracts/Apicella_2027_UKRMWS_Affordances.pdf",
+        "external": true
+      },
+      {
+        "label": "webpage",
+        "url": "https://apicis.github.io/aff-seg",
+        "external": true
+      }
+    ],
+    "abstract": "Affordance prediction is the identification of the potential actions of an Embodied AI system on a target object from multimodal inputs. Affordance prediction methods are difficult to evaluate and compare due to heterogeneous problem formulations, inconsistent dataset annotations, incomplete reporting of experimental protocols and deployment conditions. These limitations challenge fair robot manipulation benchmarking and performance comparison. To promote transparency, we propose the Affordance Sheet, a documentation detailing task formulation with its input modalities, model architectures and training information, datasets, and experimental protocols. Affordance Sheets enable reproducible benchmarking and reliable evaluation of affordance models for the deployment in real-world scenarios, including generalisation to novel conditions and human safety.",
+    "id": "ukrmws27aff"
+  },
+  {
+    "filter": "posters",
+    "year": "2027",
+    "image": "../images/ukrmws27-h2r.png",
+    "imageAlt": "UKRMWS 2027 - H2R Eval Poster",
+    "title": "Evaluating Human-to-Robot Handovers",
+    "venue": "The 8th UK Robot Manipulation Workshop, 7-8 January 2027",
+    "authors": "<b>A. Xompero</b>, C. Oh, A. Cavallaro",
+    "links": [
+      {
+        "label": "abstract",
+        "action": "abstract"
+      },
+      {
+        "label": "extended-abstract",
+        "url": "../extended-abstracts/Xompero_2027_UKRMWS_EvalH2R.pdf",
+        "external": true
+      },
+      {
+        "label": "poster",
+        "url": "../posters/Xompero_2027_UKRMWS_EvalH2R.pdf",
+        "external": true
+      },
+      {
+        "label": "webpage",
+        "url": "https://corsmal.github.io/events/rgmc/icra2026",
+        "external": true
+      }
+    ],
+    "abstract": "The ability of a robot to receive an object handed over by a person requires the design of a system that combines perception, reasoning, adaptation, motion planning, and manipulation. This task is hardly repeatable due to the intrinsic dynamic behaviour of the person and is challenging due to the variety of objects that can be handed over and the conditions where the system is deployed. In this work, we share the experience of benchmarking multiple systems recently designed as part of a competition for human-to-robot handovers of unknown containers. We reuse and validate a publicly available protocol by evaluating the systems under controlled and remote conditions in lab environments. We adapted the protocol for the on-site competition and evaluate the performance of a subset of the systems under the same on-site conditions. The systems included innovative solutions that equipped the robotic arms with custom-designed end-effectors. Achieving the best performance in the remote protocol does not translate in preserving the best performance when reproducing and deploying the system in the conditions of the on-site competition and when handling unknown objects handed over by a new person.",
+    "id": "ukrmws27evalH2R"
   }
 ]
