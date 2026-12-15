@@ -703,7 +703,7 @@
     "image": "../images/hcmiw26.png",
     "imageAlt": "Affordance sheet",
     "title": "Reproducible Multimodal Affordance Prediction",
-    "venue": "The 1st Workshop on Human-Centered Multimodal Intelligence in the Wild (HCMIW), European Conference on Computer Vision (ECCV), Malmö (Sweden), 8 September 2026",
+    "venue": "The 1st Workshop on Human-Centered Multimodal Intelligence in the Wild (HCMIW), European Conference on Computer Vision (ECCV), Malmö (Sweden), 8 September 2026.<br>Also presented at the 8th UK Robot Manipulation Workshop, 7-8 January 2027.",
     "authors": "T. Apicella, <b>A. Xompero</b>, A. Cavallaro",
     "links": [
       {
@@ -732,6 +732,16 @@
       {
         "label": "webtool",
         "url": "https://apicis.github.io/aff-sheet/aff_sheet.html",
+        "external": true
+      },
+      {
+        "label": "extended-abstract",
+        "url": "../extended-abstracts/Apicella_2027_UKRMWS_Affordances.pdf",
+        "external": true
+      },
+      {
+        "label": "poster2",
+        "url": "",
         "external": true
       }
     ],
@@ -1086,33 +1096,6 @@
   {
     "filter": "posters",
     "year": "2027",
-    "image": "../images/hcmiw26.png",
-    "imageAlt": "UKRMWS 2027 - Affordances Poster",
-    "title": "Reproducible Multimodal Affordance Prediction",
-    "venue": "The 8th UK Robot Manipulation Workshop, 7-8 January 2027",
-    "authors": "T. Apicella, <b>A. Xompero</b>, A. Cavallaro",
-    "links": [
-      {
-        "label": "abstract",
-        "action": "abstract"
-      },
-      {
-        "label": "extended-abstract",
-        "url": "../extended-abstracts/Apicella_2027_UKRMWS_Affordances.pdf",
-        "external": true
-      },
-      {
-        "label": "webpage",
-        "url": "https://apicis.github.io/aff-seg",
-        "external": true
-      }
-    ],
-    "abstract": "Affordance prediction is the identification of the potential actions of an Embodied AI system on a target object from multimodal inputs. Affordance prediction methods are difficult to evaluate and compare due to heterogeneous problem formulations, inconsistent dataset annotations, incomplete reporting of experimental protocols and deployment conditions. These limitations challenge fair robot manipulation benchmarking and performance comparison. To promote transparency, we propose the Affordance Sheet, a documentation detailing task formulation with its input modalities, model architectures and training information, datasets, and experimental protocols. Affordance Sheets enable reproducible benchmarking and reliable evaluation of affordance models for the deployment in real-world scenarios, including generalisation to novel conditions and human safety.",
-    "id": "ukrmws27aff"
-  },
-  {
-    "filter": "posters",
-    "year": "2027",
     "image": "../images/ukrmws27-h2r.png",
     "imageAlt": "UKRMWS 2027 - H2R Eval Poster",
     "title": "Evaluating Human-to-Robot Handovers",
@@ -1125,12 +1108,12 @@
       },
       {
         "label": "extended-abstract",
-        "url": "../extended-abstracts/Xompero_2027_UKRMWS_EvalH2R.pdf",
+        "url": "../resources/extended-abstracts/Xompero_2027_UKRMWS_EvalH2R.pdf",
         "external": true
       },
       {
         "label": "poster",
-        "url": "../posters/Xompero_2027_UKRMWS_EvalH2R.pdf",
+        "url": "../resources/posters/Xompero_2027_UKRMWS_EvalH2R.pdf",
         "external": true
       },
       {
